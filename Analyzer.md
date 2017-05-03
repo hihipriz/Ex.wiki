@@ -6,9 +6,13 @@ See file.txt for example input.
 Example output (Should be printed descending by percentage):
 
 Country:
+
 Israel: 80%
+
 Afghanistan: 20%
 
 OS:
+
 Windows: 90%
+
 Linux: 10%
